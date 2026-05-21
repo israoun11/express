@@ -1,0 +1,495 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Dancing+Script:wght@400..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quintessential&family=Rubik+Bubbles&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --baby-pink: #FFD1DC;
+    --deep-pink: #FFB7C5;
+    --dark-brown: #4A3525;
+    --warm-brown: #6F4E37;
+    --soft-white: #FFFAFB;
+    --glass: rgba(255, 255, 255, 0.7);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, var(--soft-white) 0%, #FFF5F7 100%);
+    scroll-behavior: smooth;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid #FFD1DC; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 10%;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2.5rem;
+}
+.hh{
+    color: #FFB7C5;
+}
+
+
+.nav-links a {
+    text-decoration: none;
+    color: #4A3525; 
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease; 
+}
+
+
+.nav-links a:hover {
+    color: #FFB7C5;
+    transform: translateY(-2px);
+}
+
+.logo { 
+    font-size: 2rem; 
+    font-family: 'Playfair Display'; 
+    color: var(--dark-brown); 
+    font-weight: 800; 
+    font-family: "Rubik Bubbles", system-ui;
+}
+
+
+.hero {
+    height: 90vh;
+    display: flex; align-items: center; justify-content: center;
+    background: url('https://i.pinimg.com/originals/12/88/9a/12889aef873b40f73bb5ae5140fcfca4.jpg') no-repeat center center/cover;
+    position: relative; 
+    margin-bottom: 50px;
+}
+
+.hero-overlay {
+    background: rgba(74, 53, 37, 0.4);
+    width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;
+}
+
+.hero-content {
+    text-align: center; color: white; padding: 2rem;
+    background: rgba(255, 255, 255, 0.2); backdrop-filter: blur(8px);
+    border-radius: 30px; border: 1px solid rgba(255,255,255,0.3);
+    max-width: 800px;
+}
+
+.hero-content h1 { font-size: 4rem; font-family: 'Playfair Display'; margin-bottom: 1rem; }
+
+
+.container { 
+    padding: 5rem 10%; 
+}
+.section-title { 
+    text-align: center; 
+    margin-bottom: 4rem; 
+    font-size: 3rem; 
+    position: relative; 
+}
+.section-title::after { 
+    display: block; 
+    font-size: 1.5rem; 
+}
+.section-title p{
+    color: var(--warm-brown);
+    font-family: "Dancing Script", cursive;
+}
+.section-title h2{
+    color: rgb(247, 170, 183);
+    font-family: "Lobster Two", sans-serif;
+}
+
+.menu-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); 
+    gap: 3rem; 
+}
+.menu-card {
+    background: white; border-radius: 30px; overflow: hidden;
+    transition: 0.5s; border: 1px solid var(--baby-pink);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+.menu-card:hover { 
+    transform: translateY(-15px) scale(1.02); 
+    box-shadow: 0 20px 40px rgba(255,183,197,0.3); 
+}
+
+.img-box { 
+    position: relative; 
+    height: 300px; 
+    overflow: hidden; 
+}
+.img-box img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: 0.8s; 
+}
+.menu-card:hover img { 
+    transform: scale(1.1) rotate(2deg); 
+}
+
+.price-tag {
+    position: absolute; top: 20px; right: 20px;
+    background: var(--dark-brown); color: white;
+    padding: 0.5rem 1.5rem; border-radius: 50px; font-weight: bold;
+}
+
+.card-info { 
+    padding: 2rem; 
+    text-align: center; 
+}
+.card-info h3 { 
+    color: var(--dark-brown); 
+    margin-bottom: 10px; 
+    font-size: 1.6rem; 
+}
+.card-info p { 
+    color: var(--warm-brown); 
+    font-size: 0.9rem; 
+    line-height: 1.6; 
+}
+
+
+
+.stats { 
+    display: flex; 
+    justify-content: space-around; 
+    background: var(--dark-brown); 
+    color: white; 
+    padding: 4rem; 
+    border-radius: 50px; 
+    margin-top: -100px; 
+    position: relative; z-index: 10; 
+}
+.stat-item h2 { 
+    font-size: 3rem; 
+    color: var(--baby-pink); 
+}
+
+
+footer { 
+    background: var(--dark-brown); 
+    color: white; 
+    text-align: center; 
+    padding: 3rem; 
+    margin-top: 5rem; 
+}
+
+
+
+
+.contact-wrapper {
+    display: flex;
+    gap: 4rem;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.contact-info-section {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+
+.info-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 25px;
+    border: 1px solid var(--baby-pink);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.info-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 15px 30px rgba(255, 183, 197, 0.2);
+}
+
+.info-icon {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-card h3 {
+    color: var(--dark-brown);
+    margin-bottom: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.info-card p {
+    color: var(--warm-brown);
+    font-size: 0.95rem;
+}
+
+
+.contact-form-section {
+    flex: 1.2;
+    min-width: 350px;
+}
+
+.glass-note-box {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 209, 220, 0.5);
+    padding: 3rem;
+    border-radius: 35px;
+    box-shadow: 0 20px 40px rgba(74, 53, 37, 0.05);
+}
+
+.note-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+.note-header h3 {
+    color: var(--dark-brown);
+    font-size: 1.8rem;
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 0.5rem;
+}
+
+.note-header p {
+    color: var(--warm-brown);
+    font-size: 0.9rem;
+}
+
+
+.creative-form .input-group {
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.creative-form input, 
+.creative-form textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--baby-pink);
+    border-radius: 15px;
+    outline: none;
+    font-family: inherit;
+    color: var(--dark-brown);
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.creative-form input:focus, 
+.creative-form textarea:focus {
+    border-color: #FFB7C5;
+    background: white;
+    box-shadow: 0 0 10px rgba(255, 183, 197, 0.2);
+}
+
+
+.creative-form .input-group label {
+    position: absolute;
+    left: 1rem;
+    top: 1rem;
+    color: #a08085;
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.creative-form input:focus ~ label,
+.creative-form input:not(:placeholder-shown) ~ label,
+.creative-form textarea:focus ~ label,
+.creative-form textarea:not(:placeholder-shown) ~ label {
+    top: -0.7rem;
+    left: 0.8rem;
+    font-size: 0.8rem;
+    background: #FFB7C5;
+    color: white;
+    padding: 0 0.5rem;
+    border-radius: 5px;
+}
+
+
+.submit-note-btn {
+    width: 100%;
+    background: var(--dark-brown);
+    color: white;
+    border: 2px solid var(--baby-pink);
+    padding: 1rem;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(74, 53, 37, 0.15);
+}
+
+.submit-note-btn:hover {
+    background: #FFB7C5;
+    color: var(--dark-brown);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(255, 183, 197, 0.4);
+}
+
+
+
+
+
+
+.closed-body {
+    background: linear-gradient(135deg, #FFFAFB 0%, #FFF0F3 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.closed-card {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 209, 220, 0.6);
+    padding: 3.5rem 2.5rem;
+    border-radius: 35px;
+    box-shadow: 0 20px 40px rgba(74, 53, 37, 0.05);
+    text-align: center;
+    max-width: 500px;
+    width: 90%;
+    border-bottom: 5px solid #FFB7C5; 
+    transition: transform 0.3s ease;
+}
+
+.closed-card:hover {
+    transform: translateY(-5px);
+}
+
+.closed-icon {
+    font-size: 4rem;
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    animation: pulseClock 2s infinite ease-in-out;
+}
+
+@keyframes pulseClock {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1) rotate(5deg); }
+    100% { transform: scale(1); }
+}
+
+.closed-card h1 {
+    font-family: 'Playfair Display', serif;
+    color: #4A3525; 
+    font-size: 2.4rem;
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.closed-card p {
+    color: #6F4E37; 
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+
+.hours-badge {
+    background: #FFD1DC; 
+    color: #4A3525;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 600;
+    display: inline-block;
+    font-size: 0.95rem;
+    border: 1px dashed #FFB7C5;
+    margin: 1rem 0;
+}
+
+.closed-card .note {
+    font-style: italic;
+    color: #a08085;
+    font-size: 0.9rem;
+    margin-top: 1.5rem;
+}
+
+
+
+
+
+
+.services-hero {
+    position: relative;
+    width: 100%;
+    height: 350px; 
+    border-radius: 30px; 
+    overflow: hidden;
+    background-image: url('https://th.bing.com/th/id/OIP.B5qUWq7yzCaj9WM4G2I1qAHaGN?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 4rem; 
+    box-shadow: 0 15px 35px rgba(74, 53, 37, 0.08);
+}
+
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(74, 53, 37, 0.4) 0%, rgba(255, 183, 197, 0.3) 100%);
+    z-index: 1;
+}
+
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.services-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem; 
+    color: #FFFFFF;
+    font-weight: 800;
+    text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.25); 
+    letter-spacing: 1px;
+}
+
+.services-hero p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.2rem;
+    color: #FFF0F3;
+    margin-top: 0.8rem;
+    font-style: italic;
+    font-weight: 300;
+    text-shadow: 1px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+
+@media (max-width: 768px) {
+    .services-hero {
+        height: 250px;
+    }
+    .services-hero h1 {
+        font-size: 2.5rem;
+    }
+    .services-hero p {
+        font-size: 1rem;
+    }
+}
